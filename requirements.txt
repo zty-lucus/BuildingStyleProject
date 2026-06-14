@@ -1,0 +1,18 @@
+torch>=2.1.0,<2.5.0
+torchvision>=0.16.0,<0.20.0
+transformers>=4.40.0,<4.50.0
+# transformers supports Grounding DINO via AutoModelForZeroShotObjectDetection
+open-clip-torch>=2.24.0
+# open-clip-torch supports ViT-L/14, SigLIP, and other advanced CLIP variants
+segment-anything
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+streamlit>=1.30.0
+Pillow>=10.0.0
+peft>=0.10.0
+accelerate>=0.28.0
+datasets>=2.18.0
